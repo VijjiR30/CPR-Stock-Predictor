@@ -1,0 +1,5 @@
+{
+  "name": "CPR Stock Predictor",
+  "description": "An AI-powered stock analysis agent that uses live data and the Central Pivot Range (CPR) indicator to predict stock trends for the next 30 days.",
+  "requestFramePermissions": []
+}
